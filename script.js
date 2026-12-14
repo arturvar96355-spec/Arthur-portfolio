@@ -70,12 +70,13 @@ const projects = [
     colors: ["#1f3a33", "#5fa58e"],
   },
   {
-    name: "Mirikom",
-    niche: "Сервис BMW, Кунцево",
+    name: "Nordwerk",
+    niche: "Сервис BMW",
     text: "Сайт автосервиса",
     url: "https://mirikom.vercel.app/",
-    img: "assets/mirikom.jpg",
-    mono: "Mk",
+    img: "assets/nordwerk.jpg",
+    mono: "Nw",
+    badge: "Демо",
     colors: ["#1b2233", "#4f7bd9"],
   },
   {
